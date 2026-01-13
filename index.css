@@ -1,0 +1,212 @@
+body{
+    background-color: lightblue;
+    align-items: center;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    color: red;
+}
+
+h2{
+    color: green;
+}
+
+.lieu{
+    font-weight: bold;
+    font-style: italic;
+}
+
+.date{
+    text-decoration: underline;
+}
+
+.card{
+    height: auto;
+    width: 25rem;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+    background-color: transparent;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px grey;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-infos{
+    text-align: left;
+}
+
+.card-header{
+    background-color: lightgrey;
+    border-radius: 10px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+input{
+    margin: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid grey;
+}
+
+input::placeholder{
+    font-style: italic;
+    color: grey;
+}
+
+li{
+    text-decoration: none;
+    list-style-type: none;
+}
+.premierli{
+    text-align: start;
+}
+
+.deuxiemeli{
+    text-align: center;
+}
+
+.troisiemeli{
+    text-align: end;
+}
+
+.div1 {
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+    box-shadow: 5px 5px 5px gray;
+    border-radius: 50%;
+}
+
+.div2 {
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+    box-shadow: 5px 5px 5px gray;
+    border-radius: 50%;
+}
+
+.div3 {
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+    box-shadow: 5px 5px 5px gray;
+    border-radius: 50%;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+
+.divmaman{
+    display: flex;
+    flex-direction: column;
+}
+
+.div21 {
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+    box-shadow: 5px 5px 5px gray;
+    border-radius: 50%;
+    align-self: flex-start;
+}
+
+.div22 {
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+    box-shadow: 5px 5px 5px gray;
+    border-radius: 50%;
+    align-self: center;
+}
+
+.div23 {
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+    box-shadow: 5px 5px 5px gray;
+    border-radius: 50%;
+    align-self: flex-end;
+}
+
+.divcenter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.divcenter div{
+    background-color:blue;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 2px solid black;
+    align-content: center;
+}
+
+.divcenter2{
+    margin:5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.divcenter2 div{
+    background-color:red;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 2px solid black; 
+}
+
+.divcenter3{
+    margin:5px;
+    display: flex;
+    justify-content: space-around
+}
+.divcenter3 div{
+    background-color:green;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 2px solid black; 
+}
+
+.divcenter4{
+    margin:5px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.divcenter4 div{
+    background-color:yellow;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 2px solid black; 
+}
